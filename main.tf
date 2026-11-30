@@ -3,6 +3,6 @@ resource "aws_instance" "jenkins_test" {
   instance_type = "t3.micro"
 
   tags = {
-    Name = "Jenkins-Terraform-Test"
+    Name = "Jenkins-Terraform-Test-2"
   }
 }
